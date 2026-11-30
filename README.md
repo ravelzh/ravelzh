@@ -7,3 +7,7 @@
 
 - [hugo-gpx-module](https://github.com/ravelzh/hugo-gpx-module) — Interactive GPX module for Hugo websites.
 - [hugo-world-map-module](https://github.com/ravelzh/hugo-world-map-module) — Interactive world map module for Hugo websites.
+
+## Applications
+
+- [markdown-easy](https://github.com/ravelzh/markdown-easy) — Native GTK4 Markdown reader and editor written in Rust.
